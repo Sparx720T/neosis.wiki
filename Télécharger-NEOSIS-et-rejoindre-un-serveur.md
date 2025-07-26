@@ -18,7 +18,7 @@ NEOSIS est un logiciel dit "Portable". NEOSIS ne s'installe pas à proprement pa
 3. Votre navigateur par défaut (Google Chrome, Microsoft Edge...) s'ouvre et télécharge automatiquement un dossier compressé nommé `NEOSIS DEV BUILD 3**.zip`
 4. Un message vous expliquant que `NEOSIS DEV BUILD 3**.zip` n'est pas sécurisé peut apparaitre dans votre navigateur. Une option vous permettra de **conserver **le fichier téléchargé
 5. Créer un dossier sur votre ordinateur (ex : NEOSIS) et décompressez **TOUS LE CONTENU** de l'archive dans votre nouveau dossier. Vous pouvez [obtenir de l'aide pour décompresser un dossier depuis le support officiel de Windows](https://support.microsoft.com/fr-fr/windows/compresser-et-d%C3%A9compresser-des-fichiers-8d28fa72-f2f9-712f-67df-f80cf89fd4e5#:~:text=Pour%20d%C3%A9compresser%20tout%20le%20contenu,.%2C%20puis%20suivez%20les%20instructions.)
-6. Exécutez le fichier `NEOSIS DEV BUILD 3XX.exe` pour lancer NEOSIS.
+6. Exécutez le fichier `NEOSIS DEV BUILD 3XX.exe` pour lancer NEOSIS. Un message (en anglais) peut vous inviter à télécharger un complément du type `Microsoft .NET Framework 6.0`. Cliquez sur OUI.
 
 
 # 3. Problèmes lié au téléchargement de NEOSIS
